@@ -1,0 +1,22 @@
+name: lidar_platform
+dependencies:
+  - python=3.12.16
+  - pip
+  - pip:
+      - PySide6-Essentials==6.12.0
+      - PySide6-Addons==6.12.0
+      - PySide6-WebEngine==6.12.0.140
+      - numpy==2.5.5
+      - scipy==1.17.0
+      - pandas==3.1.1
+      - rasterio==1.5.2
+      - geopandas==1.2.0
+      - pyproj==3.8.0
+      - pyvista==0.49.3
+      - pyvistaqt==0.14.1
+      - vtk==9.7.2
+      - laspy==2.7.0
+      - lazrs==0.9.0
+      - pyqtgraph==0.14.0
+      - h5py==3.16.0
+      - matplotlib==3.11.2

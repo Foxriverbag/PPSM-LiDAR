@@ -1,0 +1,40 @@
+# 项目专用环境与 Python 缓存
+/.conda/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# 构建产物与编辑器文件
+/build/
+/dist/
+*.egg-info/
+.idea/
+.vscode/
+node_modules/
+
+# 科研原始数据与运行产物
+/datasets/
+/raw_data/
+/outputs/
+/cache/
+/logs/
+# 项目可保存在仓库内，项目记录及运行产物不纳入版本管理
+project.json
+**/outputs/
+**/cache/
+**/logs/
+*.las
+*.laz
+*.h5
+*.hdf5
+*.tif
+*.tiff
+*.gpkg
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.geojson
