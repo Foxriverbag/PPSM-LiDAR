@@ -12,7 +12,7 @@ PPSM LiDAR 是面向 LiDAR 与多源遥感数据处理的科研桌面软件。�
 - V0.2.1 已按规划建立项目、机载 LiDAR、ICESat-2、GEDI、多源数据、森林参数反演、精度评价、工具、视图和帮助菜单；未实现功能仅提供明确标记的待开发窗口，不执行计算或下载。
 - 开发步骤及验收状态见 [ROADMAP.md](ROADMAP.md)。
 
-V0.2.1 是当前已验收的稳定源码快照。软件尚未制作 Windows 安装包，已有 Git 标签仅保存在本地仓库，未配置或推送远程仓库。
+V0.2.1 是当前已验收的稳定源码版本，可从 [GitHub Release](https://github.com/Foxriverbag/PPSM-LiDAR/releases/tag/v0.2.1) 下载。运行方法见下文的 Conda 环境与启动说明。地图资源随附 [第三方许可声明](resources/map/THIRD_PARTY_NOTICES.md)。
 
 软件图标统一存放在 `resources/icons/`。Windows 运行时优先使用 `PPSM_LiDAR_icon.ico`，其他平台使用 `PPSM_LiDAR_icon.png`；应用、主窗口、任务栏、Alt+Tab 和“关于软件”窗口共用同一图标配置。后续 Windows 打包时应将该 ICO 文件同时配置为 EXE 和快捷方式图标，并把整个图标目录纳入发行资源。
 

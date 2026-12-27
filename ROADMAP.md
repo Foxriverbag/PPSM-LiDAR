@@ -38,7 +38,6 @@ V0.2 机载 LiDAR 处理；V0.2.1 菜单完善与功能窗口预留；V0.3 ICESa
 
 ## V0.1 遗留问题与待验证事项
 
-- 目前是源码版本，未制作安装包，未配置远程 Git 仓库。
 - Step 3 已用研究者提供的真实 GeoTIFF 与 Shapefile 验证显示和叠加；在线 OSM 底图与离线网格分别测试。
 - Step 4 已用真实 LAS 验证三维显示、坐标恢复和 VTK/OpenGL；LAZ 仅读取临时测试文件，尚无真实 LAZ 验收数据。详情见 [验证记录](docs/V0.1_step4_validation.md)。
 - Step 5 已用研究者提供的真实 ATL03 和 GEDI L1B 验证光子、波形、统计图及 SVG/PDF 导出，详情见 [验证记录](docs/V0.1_step5_validation.md)。大型矢量数据的分块显示尚未实现。
@@ -77,6 +76,8 @@ Step 7 以 4 份相邻 LAS 复用单 Tile 算法。CHM 批次的 4 个核心 Til
 Step 8 仅完成已确认的点云合并、矩形裁剪和 Step 2 属性筛选复用。以 2 份从化 LAS 合并 8,689,817 点，逐块核对坐标换算及全部非坐标属性；从其中 1 份裁剪 30,532 点，逐记录与独立矩形条件一致，源文件哈希未变。菜单、左侧入口、后台任务、日志、三维预览和取消清理已测试。未运行全区；分块、降采样、去噪未开发。研究者已确认 Step 8 验收通过。
 
 ## V0.2.1
+
+源码发布入口见 [GitHub Release v0.2.1](https://github.com/Foxriverbag/PPSM-LiDAR/releases/tag/v0.2.1)。归档附带地图资源的 [第三方许可声明](resources/map/THIRD_PARTY_NOTICES.md)。
 
 | 任务 | 状态 |
 | --- | --- |
